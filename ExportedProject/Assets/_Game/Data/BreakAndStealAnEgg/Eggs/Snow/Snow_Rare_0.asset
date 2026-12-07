@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Snow_Rare
+  m_EditorClassIdentifier:
+  id: egg_snow_rare
+  displayNameEn: Tree Egg
+  displayNameRu: Древесное яйцо
+  area: 4
+  tier: 2
+  hatchDurationSeconds: 210
+  rarePityAfter: 8
+  legendaryPityAfter: 24
+  mythicPityAfter: 70
+  icon: {fileID: 21300000, guid: e1740da31460f4d4985b253996723747, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 6c3dae3894d956c40b55b1fcd2d14b64, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: ab5a26500f4824c4ab14b59288c9d169, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: b2e873f73513dac4c9edc71b421e639d, type: 2}
+    weight: 27
+  - pet: {fileID: 11400000, guid: 484f28af17a980a46b663293a24d737a, type: 2}
+    weight: 15
+  - pet: {fileID: 11400000, guid: 6c5cb1665bc97774bbe3f87eb9528e0f, type: 2}
+    weight: 6.5
+  - pet: {fileID: 11400000, guid: a766f8a6e21614340888026fb74b876d, type: 2}
+    weight: 1.5

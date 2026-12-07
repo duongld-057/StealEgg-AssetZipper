@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: EggSmal 1
+  m_EditorClassIdentifier:
+  id: 1
+  displayNameEn: Small Egg
+  displayNameRu: Маленькое яйцо
+  area: 0
+  tier: 0
+  hatchDurationSeconds: 15
+  rarePityAfter: 10
+  legendaryPityAfter: 30
+  mythicPityAfter: 90
+  icon: {fileID: 21300000, guid: 9c61696e17e53344cb407bd426e0e797, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 75faaca9e381ada4992a27358ac3e34e, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 45cd0ab1e1644e942ab561ec706e31bd, type: 2}
+    weight: 50
+  - pet: {fileID: 11400000, guid: 760e61d7fe0e53340863ef93ca0940fa, type: 2}
+    weight: 25
+  - pet: {fileID: 11400000, guid: 2001b019752545245a1aff09f388eeb1, type: 2}
+    weight: 15
+  - pet: {fileID: 11400000, guid: 98c81108541e6634393bb26b61254683, type: 2}
+    weight: 7
+  - pet: {fileID: 11400000, guid: e9d4ea539c93ae346b6c7e9e17db08c3, type: 2}
+    weight: 3

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Shark_1
+  m_EditorClassIdentifier:
+  id: pet_shark_1
+  displayNameEn: Lavender Shark
+  displayNameRu: Лавандовая акула
+  area: 6
+  rarity: 4
+  spawnZones:
+  - FoodZone_Ocean
+  icon: {fileID: 21300000, guid: 2753317c98681f84ebae8fa8d01de80d, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: dfee67da08c3a66419d523b3adbd9557, type: 2}
+  incomePerSecond: 17803282.137789905
+  moveSpeed: 1.6500001
+  visualScale: 1

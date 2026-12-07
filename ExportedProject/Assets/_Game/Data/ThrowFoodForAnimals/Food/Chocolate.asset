@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: Chocolate
+  m_EditorClassIdentifier:
+  id: chocolate
+  nameEn: Chocolate
+  nameRu: Шоколад
+  price: 3200000000
+  tier: 5
+  rarity: 3
+  rarityLuckMultiplier: 4.67
+  icon: {fileID: 21300000, guid: cf1143e84d8d76d41b4969ccd380db85, type: 2}
+  prefab: {fileID: 1709254077376921, guid: d17e07876c8ee9e4fb43162c5ae5c733, type: 2}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: RoyalMooncake
+  m_EditorClassIdentifier:
+  id: royal_mooncake
+  nameEn: Royal Mooncake
+  nameRu: Королевский лунный пряник
+  price: 7.2E+28
+  tier: 19
+  rarity: 12
+  rarityLuckMultiplier: 1635
+  icon: {fileID: 21300000, guid: 037409bf6e7793e41a12514fbaaedc19, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 26b889d47c5973e439c21676e4e40470, type: 2}

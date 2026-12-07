@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: PauseTapContinueMessage
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: PauseTapContinueMessage
+  englishValue: "Game paused.\nTap to continue."
+  russianValue: "Игра приостановлена.\r\nНажмите, чтобы продолжить."
+  japaneseValue: "ゲームが一時停止しました。\r\nタップして続けてください。"
+  chineseValue: "游戏暂停。\r\n点击继续。"
+  turkishValue: "Oyun Duraklatıldı.\r\nDevam Etmek İçin Tıklayın."
+  hindiValue: "खेल रोका गया।\r\nजारी रखने के लिए टैप करे।"
+  koreanValue: "게임이 일시 중지되었습니다.\r\n탭하여 계속하십시오."
+  portuguese: "Jogo pausado.\nToque para continuar."
+  indonesian: "Permainan dijeda.\nKetuk untuk melanjutkan."
+  german: "Spiel pausiert.\nTippen, um fortzufahren."
+  spanish: "Juego pausado.\nToca para continuar."
+  italian: "Gioco in pausa.\nTocca per continuare."
+  ukrainian: "Гру призупинено.\nТоркніться, щоб продовжити."
+  polish: "Gra wstrzymana.\nDotknij, aby kontynuować."
+  french:

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: Jungle_Legendary
+  m_EditorClassIdentifier:
+  id: egg_jungle_legendary
+  displayNameEn: Legendary Jungle Egg
+  displayNameRu: Легендарное яйцо джунглей
+  area: 3
+  tier: 4
+  hatchDurationSeconds: 190
+  rarePityAfter: 6
+  legendaryPityAfter: 18
+  mythicPityAfter: 50
+  icon: {fileID: 21300000, guid: 773823c668f50804f940d7b094294e56, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 68b5037591d48b544913f04477af4a9a, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 873a3547509327c49b5b5a8b58d7d950, type: 2}
+    weight: 8
+  - pet: {fileID: 11400000, guid: 430fb93075d01db49a1c686335412250, type: 2}
+    weight: 11
+  - pet: {fileID: 11400000, guid: 159fdc419c858234cae28d9facf03651, type: 2}
+    weight: 11
+  - pet: {fileID: 11400000, guid: e3422bf93fd531447b081c331ff30f1c, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: b1f45e5ca6939e947ac129ec6413e0c8, type: 2}
+    weight: 28
+  - pet: {fileID: 11400000, guid: 7511a7fb9c2be2241a642ddee3636147, type: 2}
+    weight: 10

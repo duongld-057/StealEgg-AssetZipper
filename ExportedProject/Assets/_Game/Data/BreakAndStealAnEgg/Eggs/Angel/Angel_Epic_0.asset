@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Angel_Epic
+  m_EditorClassIdentifier:
+  id: egg_angel_epic
+  displayNameEn: Epic Angel Egg
+  displayNameRu: Эпическое ангельское яйцо
+  area: 12
+  tier: 3
+  hatchDurationSeconds: 1020
+  rarePityAfter: 7
+  legendaryPityAfter: 21
+  mythicPityAfter: 60
+  icon: {fileID: 21300000, guid: e9348e1563b1d374991e117a29049788, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: a70ed25bb7fa3844f9431012a0121b18, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 6d5fd557559d7144299a2303bb9c4bba, type: 2}
+    weight: 8
+  - pet: {fileID: 11400000, guid: f2f6ce0bb37413340a775c9e884599c0, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: 36bf3da898ad8054ab6cabe8ef46678c, type: 2}
+    weight: 25
+  - pet: {fileID: 11400000, guid: 14f44a70191936b48866335d39c65876, type: 2}
+    weight: 15
+  - pet: {fileID: 11400000, guid: 614c49057423e5842b58e810bafc0c2a, type: 2}
+    weight: 2
+  - pet: {fileID: 11400000, guid: 3e7e185d09d497d4281d377523078d94, type: 2}
+    weight: 2

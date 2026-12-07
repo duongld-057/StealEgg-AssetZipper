@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: StingRay_Ocean
+  m_EditorClassIdentifier:
+  id: breaksteal_stingray_ocean
+  displayNameEn: Sandray
+  displayNameRu: Песочный скат
+  area: 6
+  rarity: 4
+  spawnZones:
+  - FoodZone_Ocean
+  icon: {fileID: 21300000, guid: 096d6181d57c9c648a4e84e15f8b6a20, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: dffc9022b714edc40a54ff10052c18b0, type: 2}
+  incomePerSecond: 19827032.282500904
+  moveSpeed: 1.5
+  visualScale: 1

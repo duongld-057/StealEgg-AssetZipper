@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Whale_1_FoodZone_DeepWaters
+  m_EditorClassIdentifier:
+  id: zonecopy_pet_whale_1_FoodZone_DeepWaters
+  displayNameEn: Trench Skyblue Whale
+  displayNameRu: Лазурный кит глубин
+  area: 6
+  rarity: 4
+  spawnZones:
+  - FoodZone_DeepWaters
+  icon: {fileID: 21300000, guid: 295916ab1a95c1b4896157e4769822a5, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: c6c431ed48914e149bf35f09f805b957, type: 2}
+  incomePerSecond: 2598076211353317.5
+  moveSpeed: 1.2
+  visualScale: 1

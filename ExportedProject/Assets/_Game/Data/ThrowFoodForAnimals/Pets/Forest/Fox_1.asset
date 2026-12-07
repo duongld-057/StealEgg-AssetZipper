@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Fox
+  m_EditorClassIdentifier:
+  id: pet_fox
+  displayNameEn: Autumn Fox
+  displayNameRu: Осенняя лиса
+  area: 0
+  rarity: 2
+  spawnZones:
+  - FoodZone_Forest
+  icon: {fileID: 21300000, guid: 1f862744e1d6dbf47b02192ad33a1689, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: f8109b20a6cb9bd4e939fd9e7a26850e, type: 2}
+  incomePerSecond: 5.172818579717867
+  moveSpeed: 1.5
+  visualScale: 1

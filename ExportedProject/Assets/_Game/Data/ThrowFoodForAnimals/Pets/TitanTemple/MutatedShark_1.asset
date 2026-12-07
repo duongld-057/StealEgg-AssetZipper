@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: MutatedShark
+  m_EditorClassIdentifier:
+  id: pet_mutated_shark
+  displayNameEn: Razorfin
+  displayNameRu: Бритвоплав
+  area: 11
+  rarity: 5
+  spawnZones:
+  - FoodZone_Mountains
+  icon: {fileID: 21300000, guid: f8ba15e194ad82c4cb2eb3f6f8cd31e7, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: efc9dd240f0a51347b6d77f893358104, type: 2}
+  incomePerSecond: 2500000000.0000005
+  moveSpeed: 1.5
+  visualScale: 1

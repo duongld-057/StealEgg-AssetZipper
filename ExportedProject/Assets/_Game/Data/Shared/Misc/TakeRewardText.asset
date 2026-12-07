@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: TakeRewardText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: TakeReward
+  englishValue: Take reward
+  russianValue: Забрать награду
+  japaneseValue: 報酬を受け取る
+  chineseValue: 领取奖励
+  turkishValue: Ödülü al
+  hindiValue: इनाम लें
+  koreanValue: 보상 받기
+  portuguese: Pegar recompensa
+  indonesian: Ambil hadiah
+  german: Belohnung abholen
+  spanish: Tomar recompensa
+  italian: Prendi la ricompensa
+  ukrainian: Забрати нагороду
+  polish: Weź nagrodę
+  french:

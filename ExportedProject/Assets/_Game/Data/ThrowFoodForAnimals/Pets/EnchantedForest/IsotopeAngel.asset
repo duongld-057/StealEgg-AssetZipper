@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: IsotopeAngel
+  m_EditorClassIdentifier:
+  id: throwfood_isotopeangel
+  displayNameEn: Neon Seraph
+  displayNameRu: Неоновый серафим
+  area: 14
+  rarity: 5
+  spawnZones:
+  - FoodZone_NuclearWasteland
+  icon: {fileID: 21300000, guid: 614c01e185b7ab94e8f1f790a2b37c16, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: a2a50bee39f5ed54eb2187f788480132, type: 2}
+  incomePerSecond: 3.515624999999991E+20
+  moveSpeed: 1.5
+  visualScale: 1

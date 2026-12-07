@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Swordfish
+  m_EditorClassIdentifier:
+  id: reference_swordfish
+  displayNameEn: Spearfin
+  displayNameRu: Копьеплав
+  area: 6
+  rarity: 0
+  spawnZones:
+  - FoodZone_DeepWaters
+  icon: {fileID: 21300000, guid: c242632f8f2745640bff8cef5123504c, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 536d02808e43e6a4cb05bf207fe1b129, type: 2}
+  incomePerSecond: 500000000000000
+  moveSpeed: 1.5
+  visualScale: 1

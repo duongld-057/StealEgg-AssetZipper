@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: CrescentIbis
+  m_EditorClassIdentifier:
+  id: eclipsekingdom_crescentibis
+  displayNameEn: Crescent Ibis
+  displayNameRu: Серповидный ибис
+  area: 16
+  rarity: 0
+  spawnZones:
+  - FoodZone_EclipseKingdom
+  icon: {fileID: 21300000, guid: 79c69a53ee062224eb7e73b82e15cddf, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 9e8c4e4d4c7001a4ba4242bbfb23c51d, type: 2}
+  incomePerSecond: 1.1924752182604E+21
+  moveSpeed: 1.5
+  visualScale: 1

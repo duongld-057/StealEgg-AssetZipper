@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: Prehistoric_Epic
+  m_EditorClassIdentifier:
+  id: egg_prehistoric_epic
+  displayNameEn: Epic Prehistoric Egg
+  displayNameRu: Эпическое доисторическое яйцо
+  area: 7
+  tier: 3
+  hatchDurationSeconds: 500
+  rarePityAfter: 7
+  legendaryPityAfter: 21
+  mythicPityAfter: 60
+  icon: {fileID: 21300000, guid: 8b7ffc49b96483a41933578c236dba46, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 913ffdd068c022d4cba88951fc2e8690, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 1a86e95c3eb5f4046a597adfb5863654, type: 2}
+    weight: 15
+  - pet: {fileID: 11400000, guid: a3c875be30428b24aa05fad724fe0fe8, type: 2}
+    weight: 15
+  - pet: {fileID: 11400000, guid: fc2e27e0287f11043b1a396381f0faee, type: 2}
+    weight: 25
+  - pet: {fileID: 11400000, guid: fa5c549a7027aa2449d7ee87ce7642b5, type: 2}
+    weight: 7.5
+  - pet: {fileID: 11400000, guid: cc772eaca606e0e429a91e2894e8fcf3, type: 2}
+    weight: 7.5
+  - pet: {fileID: 11400000, guid: e9472ffb262f1fa49a24f9fc3fb08da5, type: 2}
+    weight: 1.3333333
+  - pet: {fileID: 11400000, guid: 09c8f70ff9df7714a937a7eed8cf00d7, type: 2}
+    weight: 1.3333333
+  - pet: {fileID: 11400000, guid: 8ad7ab0ec70b9dd40ae788c85d88a741, type: 2}
+    weight: 1.3333333

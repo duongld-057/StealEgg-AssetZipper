@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Tralaledon
+  m_EditorClassIdentifier:
+  id: pet_tralaledon
+  displayNameEn: Reef Stomper
+  displayNameRu: Рифовый топотун
+  area: 7
+  rarity: 5
+  spawnZones:
+  - FoodZone_PrehistoricForest
+  icon: {fileID: 21300000, guid: 2a07828539b7cc541bc8af4104a986fd, type: 2}
+  worldPrefab: {fileID: 1884547391421755, guid: 4a28e4677484a4047aa5cdf331574b35, type: 2}
+  incomePerSecond: 109999999999999.83
+  moveSpeed: 1.5
+  visualScale: 1

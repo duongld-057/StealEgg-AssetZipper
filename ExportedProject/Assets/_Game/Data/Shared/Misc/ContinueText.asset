@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: ContinueText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: Continue
+  englishValue: Continue
+  russianValue: Продолжить
+  japaneseValue: 続ける
+  chineseValue: 继续
+  turkishValue: Devam et
+  hindiValue: जारी रखें
+  koreanValue: 계속하기
+  portuguese: Continuar
+  indonesian: Lanjutkan
+  german: Fortsetzen
+  spanish: Continuar
+  italian: Continua
+  ukrainian: Продовжити
+  polish: Kontynuuj
+  french:

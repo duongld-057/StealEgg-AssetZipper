@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: CandyCorn
+  m_EditorClassIdentifier:
+  id: candy_corn
+  nameEn: Candy Corn
+  nameRu: Конфета-кукуруза
+  price: 2.5E+25
+  tier: 15
+  rarity: 9
+  rarityLuckMultiplier: 139
+  icon: {fileID: 21300000, guid: 9039fe42856a2264981f1592136c5ec9, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 362ccd4f03c09c64eaa541f78c846768, type: 2}

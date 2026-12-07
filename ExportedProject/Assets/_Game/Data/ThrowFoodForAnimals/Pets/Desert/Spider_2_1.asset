@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Spider_2
+  m_EditorClassIdentifier:
+  id: pet_spider_2
+  displayNameEn: Duskweaver
+  displayNameRu: Сумеречный паук
+  area: 2
+  rarity: 5
+  spawnZones:
+  - FoodZone_Desert
+  icon: {fileID: 21300000, guid: 53f68d43921d22f4f9bc7d5e0d073119, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 0b3284b71d16d1a408195cff1df77b15, type: 2}
+  incomePerSecond: 9797.95897113271
+  moveSpeed: 1.2
+  visualScale: 1

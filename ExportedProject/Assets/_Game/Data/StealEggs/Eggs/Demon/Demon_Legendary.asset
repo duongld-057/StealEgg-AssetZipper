@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: Demon_Legendary
+  m_EditorClassIdentifier:
+  id: egg_demon_legendary
+  displayNameEn: Legendary Demon Egg
+  displayNameRu: Легендарное демоническое яйцо
+  area: 13
+  tier: 4
+  hatchDurationSeconds: 1200
+  rarePityAfter: 6
+  legendaryPityAfter: 18
+  mythicPityAfter: 50
+  icon: {fileID: 21300000, guid: 9683f6302c1c9f847a68651b40864b4a, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 17247948b9521074ebafdfa8ba0be339, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 0ecf1db1924fdd446906100ccd76b60a, type: 2}
+    weight: 2
+  - pet: {fileID: 11400000, guid: f38aa41cb9883fa43a6061f7dcd2b5b1, type: 2}
+    weight: 22
+  - pet: {fileID: 11400000, guid: c0d2035294793614f898503507fd8e5c, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: 39d0c988c4be4924d8e14180c555dda6, type: 2}
+    weight: 14
+  - pet: {fileID: 11400000, guid: a547821a7a7b6a94689446ec6b8db058, type: 2}
+    weight: 14
+  - pet: {fileID: 11400000, guid: 4eee30e33220d744c9f797668cd108da, type: 2}
+    weight: 5
+  - pet: {fileID: 11400000, guid: 1a5e42f15e7bb6c4cbf27a2205d847f5, type: 2}
+    weight: 5

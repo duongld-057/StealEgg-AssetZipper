@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Elephant_2
+  m_EditorClassIdentifier:
+  id: pet_elephant_2
+  displayNameEn: Lilac Elephant
+  displayNameRu: Сиреневый слон
+  area: 8
+  rarity: 4
+  spawnZones:
+  - FoodZone_ShadowRealm
+  icon: {fileID: 21300000, guid: 11c19efede90424478db59e278b819d9, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: d726bd95047620843911485eb8afcc4d, type: 2}
+  incomePerSecond: 1.0968101369612716E+18
+  moveSpeed: 1.2
+  visualScale: 1

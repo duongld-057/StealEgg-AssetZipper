@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: SpectralCottonCandy
+  m_EditorClassIdentifier:
+  id: spectral_cotton_candy
+  nameEn: Spectral Cotton Candy
+  nameRu: Спектральная сахарная вата
+  price: 1E+28
+  tier: 18
+  rarity: 11
+  rarityLuckMultiplier: 883
+  icon: {fileID: 21300000, guid: b8f518ce5537de34eaca446c27bb59ef, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 44a400cbb90885d418ba6d7082fd848e, type: 2}

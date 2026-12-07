@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: CrystalStag
+  m_EditorClassIdentifier:
+  id: pet_egg_crystal_stag
+  displayNameEn: Jade Antlers
+  displayNameRu: Нефритовые рога
+  area: 0
+  rarity: 3
+  spawnZones:
+  - PetEggOnly
+  icon: {fileID: 21300000, guid: 363a795ad11d3474286dc05623a87cd9, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 21591af886b014f4d8a93c6b9f874bcb, type: 2}
+  incomePerSecond: 7.031249999999983E+20
+  moveSpeed: 1.5
+  visualScale: 1

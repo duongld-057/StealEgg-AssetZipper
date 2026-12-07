@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Bladehide
+  m_EditorClassIdentifier:
+  id: pet_bladehide
+  displayNameEn: Scythehorn
+  displayNameRu: Рог-коса
+  area: 11
+  rarity: 2
+  spawnZones:
+  - FoodZone_Mountains
+  icon: {fileID: 21300000, guid: dc61b0eff8a3b1c4299117a76a3d1c9c, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 5ee24b44932fcaa46bd9c74210c8aac0, type: 2}
+  incomePerSecond: 2052766286.7558937
+  moveSpeed: 1.5
+  visualScale: 1

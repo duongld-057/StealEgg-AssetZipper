@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: AdStartsInText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: AdStartsIn
+  englishValue: Ad starts in [...]
+  russianValue: Реклама через [...]
+  japaneseValue: 広告まで [...]
+  chineseValue: 广告开始 [...]
+  turkishValue: Reklam başlıyor [...]
+  hindiValue: विज्ञापन में [...]
+  koreanValue: 광고 시작 [...]
+  portuguese: Anúncio em [...]
+  indonesian: Iklan dalam [...]
+  german: Werbung in [...]
+  spanish: Anuncio en [...]
+  italian: Annuncio tra [...]
+  ukrainian: Реклама через [...]
+  polish: Reklama za [...]
+  french:

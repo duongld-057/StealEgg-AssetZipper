@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Forest_Common
+  m_EditorClassIdentifier:
+  id: egg_forest_common
+  displayNameEn: Rock Egg
+  displayNameRu: Каменное яйцо
+  area: 0
+  tier: 0
+  hatchDurationSeconds: 5
+  rarePityAfter: 10
+  legendaryPityAfter: 30
+  mythicPityAfter: 90
+  icon: {fileID: 21300000, guid: 58b3ff48db30648408116890483faca8, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: efe6d544b0788874c85fac951f0064bb, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 2fe0a2dbe828ded4f97b6ff02c68ca55, type: 2}
+    weight: 31
+  - pet: {fileID: 11400000, guid: f062b54c80fd52f4f9af37aafaab603d, type: 2}
+    weight: 31
+  - pet: {fileID: 11400000, guid: a333768f125c3d848bdaa2ad5690e8d4, type: 2}
+    weight: 25
+  - pet: {fileID: 11400000, guid: f15330c4cc2d70d4f8fb1b89df4aa4ca, type: 2}
+    weight: 4.5
+  - pet: {fileID: 11400000, guid: 3e31e3b0db02a9442af3f095619419dc, type: 2}
+    weight: 4.5
+  - pet: {fileID: 11400000, guid: 64d48792f14a3a64a9c9db8392e993a0, type: 2}
+    weight: 1.5
+  - pet: {fileID: 11400000, guid: 1abc1fa1be0d87a4c9b2775258a11c78, type: 2}
+    weight: 1.5
+  - pet: {fileID: 11400000, guid: cd213229c680129438f1ab77d2f57bd9, type: 2}
+    weight: 0.8
+  - pet: {fileID: 11400000, guid: 156f9ba3605c92e44843ea536367b6c6, type: 2}
+    weight: 0.2

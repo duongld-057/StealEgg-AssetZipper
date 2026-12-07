@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1532832008, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: RuntimeAssets
+  m_EditorClassIdentifier:
+  platformProfiles:
+  - {fileID: 11400000, guid: 5bbd9abe7a1ee734ebd4f32f66d21e27, type: 2}
+  - {fileID: 11400000, guid: f1f24f068fa690f4397b4fba57282f93, type: 2}
+  - {fileID: 11400000, guid: f2176fe969f24484e898e68910c2a825, type: 2}
+  - {fileID: 11400000, guid: 43149eaecbfcee844908a8e72232f889, type: 2}
+  - {fileID: 11400000, guid: 77f37143ba8670c4a80f8863ccf589b1, type: 2}
+  - {fileID: 11400000, guid: 3fa3e039b027cb84587eb604e13ab10b, type: 2}
+  - {fileID: 11400000, guid: 106bb287f13d18047b1228b9d6abc200, type: 2}
+  - {fileID: 11400000, guid: 9fdc0d5b424383943a86ca46454960d9, type: 2}
+  - {fileID: 11400000, guid: 33b47a3f420286348acbaf07d118fc1a, type: 2}
+  - {fileID: 11400000, guid: 2d3746fd04a758e4a8f19cb3475aab73, type: 2}
+  - {fileID: 11400000, guid: f0faefa60a6e46247839f91f821a41b8, type: 2}
+  - {fileID: 11400000, guid: b946fcecada1a1b49974a47ca18670a0, type: 2}
+  - {fileID: 11400000, guid: 7270ae54d06785d4aa088a7f87689408, type: 2}
+  - {fileID: 11400000, guid: bd06ca5155b3f5d48a5e06b8dfe013d8, type: 2}
+  - {fileID: 11400000, guid: 9f6b1a8359630c14e84f4f8748310c39, type: 2}
+  <DefaultPauseTemplate>k__BackingField: {fileID: 11400000, guid: bbbb3b82beab738429d0267deaa81222, type: 2}
+  <DefaultProductsTemplate>k__BackingField: {fileID: 11400000, guid: ef38fd93ad10e804bb68ef3a60bd66cd, type: 2}
+  <DefaultRewardsTemplate>k__BackingField: {fileID: 11400000, guid: 8737c2e68349e584a99fed0b5e4bd830, type: 2}
+  <Localization>k__BackingField: {fileID: 11400000, guid: f869b68410c474b48881abf0bed1d4c2, type: 2}
+  <ShadowStyle>k__BackingField: {fileID: 11400000, guid: c4b7fc47aeb58c44b8cde1dd4ae9dd3a, type: 2}
+  <MessageStyle>k__BackingField: {fileID: 11400000, guid: 82958668269cb9f4d8bce8573afc984b, type: 2}
+  <GreenButtonStyle>k__BackingField: {fileID: 11400000, guid: b58245e242382504798b42ad53879cf5, type: 2}
+  <RedButtonStyle>k__BackingField: {fileID: 11400000, guid: 5e415dd20fca0924496f171dcc8f8a2f, type: 2}
+  <YellowButtonStyle>k__BackingField: {fileID: 11400000, guid: e3959359d05270b47946ab4e882c51cc, type: 2}
+  <RotationLockStyle>k__BackingField: {fileID: 0}
+  <HeaderStyle>k__BackingField: {fileID: 11400000, guid: d78b4dbfcbadc334d9a1f4ce7a5e6937, type: 2}
+  <NotificationStyle>k__BackingField: {fileID: 11400000, guid: 840253c78f0562241ae8c4f277f50be1, type: 2}
+  <LoadingCircleTexture>k__BackingField: {fileID: 2800000, guid: 8d45272a14223724cbb2b1c0c7099c18, type: 3}
+  <LoadingCircleMaterial>k__BackingField: {fileID: 2100000, guid: da8647c4532d8a44190a0c7b2575ada4, type: 2}

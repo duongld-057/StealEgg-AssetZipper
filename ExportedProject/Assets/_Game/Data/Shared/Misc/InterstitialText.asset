@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: InterstitialText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: Interstitial
+  englishValue: "Interstitial\nadvertisement"
+  russianValue: "Межстраничная\nреклама"
+  japaneseValue: "インタースティシャル\r\n広告"
+  chineseValue: 插页广告
+  turkishValue: "Geçiş\r\nreklamı"
+  hindiValue: "अंतरवर्ती\r\nविज्ञापन"
+  koreanValue: "인터스티셜\r\n광고"
+  portuguese: "Anúncio\nintersticial"
+  indonesian: "Iklan\ninterstisial"
+  german: "Interstitial\nWerbung"
+  spanish: "Anuncio\nintersticial"
+  italian: "Annuncio\ninterstiziale"
+  ukrainian: "Міжсторінкова\nреклама"
+  polish: "Reklama\nmiędzystronicowa"
+  french:

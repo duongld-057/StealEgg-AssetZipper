@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: Volcano_Uncommon
+  m_EditorClassIdentifier:
+  id: egg_volcano_uncommon
+  displayNameEn: Uncommon Volcanic Egg
+  displayNameRu: Необычное вулканическое яйцо
+  area: 5
+  tier: 1
+  hatchDurationSeconds: 780
+  rarePityAfter: 9
+  legendaryPityAfter: 27
+  mythicPityAfter: 80
+  icon: {fileID: 21300000, guid: 504fd0897111de341b4ca875144ff1ef, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 07f5bbc053a26014095dbcfe6055d597, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 5d721d036a5b16e40ad146e12d28ac03, type: 2}
+    weight: 16
+  - pet: {fileID: 11400000, guid: 46e222e1252152c4d92959f97bae3831, type: 2}
+    weight: 7
+  - pet: {fileID: 11400000, guid: 3a93e58fe26c35f439b23a0eb5f0d665, type: 2}
+    weight: 0.8
+  - pet: {fileID: 11400000, guid: 3eb245698ad832648a64c074b5f72be2, type: 2}
+    weight: 0.8
+  - pet: {fileID: 11400000, guid: 45d95dfa5864e614b9a0c97fe762b8e1, type: 2}
+    weight: 0.8
+  - pet: {fileID: 11400000, guid: 65f770dc56a5cf34fbd14472bcd23821, type: 2}
+    weight: 0.3
+  - pet: {fileID: 11400000, guid: 9b12d617ef1d1c641a51183968097184, type: 2}
+    weight: 0.3

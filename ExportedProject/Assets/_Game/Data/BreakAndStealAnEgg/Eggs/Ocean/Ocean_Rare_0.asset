@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Ocean_Rare
+  m_EditorClassIdentifier:
+  id: egg_ocean_rare
+  displayNameEn: Angel Egg
+  displayNameRu: Ангельское яйцо
+  area: 6
+  tier: 2
+  hatchDurationSeconds: 360
+  rarePityAfter: 8
+  legendaryPityAfter: 24
+  mythicPityAfter: 70
+  icon: {fileID: 21300000, guid: 9f1459e206d3b9f4ea128029b2484748, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 85ff079f5e65dc841b32eb558763c890, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: b95a5352488568442bcd2a5a7be1eb4b, type: 2}
+    weight: 27
+  - pet: {fileID: 11400000, guid: c666f8c744282a64a92e87aea3d81c75, type: 2}
+    weight: 7.5
+  - pet: {fileID: 11400000, guid: f2c7b80aad3f3564092762e13dc31834, type: 2}
+    weight: 7.5
+  - pet: {fileID: 11400000, guid: 858578d8ddca95946bf12a5568cf802a, type: 2}
+    weight: 3.25
+  - pet: {fileID: 11400000, guid: 930fc62f2f1e25d4e8bfb337c4d8387c, type: 2}
+    weight: 3.25
+  - pet: {fileID: 11400000, guid: 5d0847b52f339144dbf70179800f4946, type: 2}
+    weight: 0.75
+  - pet: {fileID: 11400000, guid: b5a86ef18981e6c439902a39d6ebb751, type: 2}
+    weight: 0.75

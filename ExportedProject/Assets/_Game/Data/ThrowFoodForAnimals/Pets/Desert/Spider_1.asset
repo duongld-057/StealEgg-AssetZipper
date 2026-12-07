@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Spider
+  m_EditorClassIdentifier:
+  id: pet_spider
+  displayNameEn: Oakweaver
+  displayNameRu: Дубовый паук
+  area: 2
+  rarity: 3
+  spawnZones:
+  - FoodZone_Desert
+  icon: {fileID: 21300000, guid: 7c0e3d7149d98784e9d810efba615251, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: ec0d4e2519eba734b9586f9788644bbe, type: 2}
+  incomePerSecond: 5156.36289519382
+  moveSpeed: 1.6500001
+  visualScale: 1

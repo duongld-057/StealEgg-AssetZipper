@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: Snow_Rare
+  m_EditorClassIdentifier:
+  id: egg_snow_rare
+  displayNameEn: Rare Snow Egg
+  displayNameRu: Редкое снежное яйцо
+  area: 4
+  tier: 2
+  hatchDurationSeconds: 210
+  rarePityAfter: 8
+  legendaryPityAfter: 24
+  mythicPityAfter: 70
+  icon: {fileID: 21300000, guid: 86679b9ff529dcb4f9f1fbd0e2b14f9d, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 12d4a02d5683d7140b7077e00bca80cb, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: acf0d9bf95a6e2e419190065028f3930, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: 23f367f6364564c4ab32bbe9d4add240, type: 2}
+    weight: 27
+  - pet: {fileID: 11400000, guid: 4f96046cc2ffce74e9d23290ad90a314, type: 2}
+    weight: 15
+  - pet: {fileID: 11400000, guid: a82430c3715092a4b83783aa2ca238c3, type: 2}
+    weight: 6.5
+  - pet: {fileID: 11400000, guid: 492593cc5852c914f8659fa0ce538949, type: 2}
+    weight: 1.5

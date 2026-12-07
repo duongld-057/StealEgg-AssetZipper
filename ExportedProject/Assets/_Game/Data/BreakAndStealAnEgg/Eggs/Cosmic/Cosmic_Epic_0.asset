@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Cosmic_Epic
+  m_EditorClassIdentifier:
+  id: egg_cosmic_epic
+  displayNameEn: Black Hole Egg
+  displayNameRu: Яйцо чёрной дыры
+  area: 8
+  tier: 3
+  hatchDurationSeconds: 700
+  rarePityAfter: 7
+  legendaryPityAfter: 21
+  mythicPityAfter: 60
+  icon: {fileID: 21300000, guid: dc08d66c75cba194e8cd83303a9b4115, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 38bce4f5ee843ab4ebe19eba2cf04e0d, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 025485d1c552649469342d35baffc204, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: 5f476f60bf9779c4a825adf7b422e295, type: 2}
+    weight: 25
+  - pet: {fileID: 11400000, guid: ccfc65e04a3a4194b8034177b874b45c, type: 2}
+    weight: 7.5
+  - pet: {fileID: 11400000, guid: 308b010cc07d13040999d9a507f1b06f, type: 2}
+    weight: 7.5
+  - pet: {fileID: 11400000, guid: f621139e3c0d70e428a9c01f28aeb3e2, type: 2}
+    weight: 2
+  - pet: {fileID: 11400000, guid: 5327c72724afc5b428d05ce81aa2f4e0, type: 2}
+    weight: 2

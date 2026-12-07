@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Volcano_Common
+  m_EditorClassIdentifier:
+  id: egg_volcano_common
+  displayNameEn: Sea Stones Egg
+  displayNameRu: Яйцо морских камней
+  area: 5
+  tier: 0
+  hatchDurationSeconds: 720
+  rarePityAfter: 10
+  legendaryPityAfter: 30
+  mythicPityAfter: 90
+  icon: {fileID: 21300000, guid: bc212848512d0ea48927681eb3c3e54a, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 1668b27f85d26c94c94c799b0a62d2f1, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 4e051e07cb0c50f45bd09a98208fe6f1, type: 2}
+    weight: 9
+  - pet: {fileID: 11400000, guid: 82c1c8b81744c994b92fba334e15d803, type: 2}
+    weight: 3
+  - pet: {fileID: 11400000, guid: 9abb3dd5b12fa304f8b9eaa805d990e9, type: 2}
+    weight: 0.2666667
+  - pet: {fileID: 11400000, guid: f48579656f3bc784bb935a4b3b390e4b, type: 2}
+    weight: 0.2666667
+  - pet: {fileID: 11400000, guid: ea78a21a4b4c62644abd11b8071cf852, type: 2}
+    weight: 0.2666667
+  - pet: {fileID: 11400000, guid: 38495a6f1d70dd944bb051640830896e, type: 2}
+    weight: 0.1
+  - pet: {fileID: 11400000, guid: 41432ae36a5d69647a64f97718ab187e, type: 2}
+    weight: 0.1

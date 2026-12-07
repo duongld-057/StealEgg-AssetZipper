@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb001e3be9a46ab95a9d33b00edfb3d, type: 3}
+  m_Name: Octopus_2
+  m_EditorClassIdentifier:
+  id: pet_octopus_2
+  displayNameEn: Octopus 2
+  displayNameRu: Осьминог 2
+  area: 6
+  rarity: 3
+  icon: {fileID: 21300000, guid: 79a6fcd50df2cf44bbc40d0f76b1bea3, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 6e98de1676dc7f64f840d26324ee6406, type: 2}
+  incomePerSecond: 3500
+  moveSpeed: 1.2
+  visualScale: 1

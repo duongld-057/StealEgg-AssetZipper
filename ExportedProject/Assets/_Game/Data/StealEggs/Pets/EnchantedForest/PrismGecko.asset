@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce6c04c147564c86b3a859cb5a00da7, type: 3}
+  m_Name: PrismGecko
+  m_EditorClassIdentifier:
+  id: pet_prism_gecko
+  displayNameEn: Prism Gecko
+  displayNameRu: Призматический геккон
+  area: 14
+  rarity: 0
+  icon: {fileID: 21300000, guid: 2343d198b6374274c863479cdfee6eec, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 317071275ab2c224d9011961802c375b, type: 2}
+  incomePerSecond: 15000000
+  moveSpeed: 1.5
+  visualScale: 1

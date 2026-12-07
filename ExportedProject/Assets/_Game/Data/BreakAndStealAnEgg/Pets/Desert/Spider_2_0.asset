@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb001e3be9a46ab95a9d33b00edfb3d, type: 3}
+  m_Name: Spider_2
+  m_EditorClassIdentifier:
+  id: pet_spider_2
+  displayNameEn: Llama
+  displayNameRu: Лама
+  area: 2
+  rarity: 5
+  icon: {fileID: 21300000, guid: b90a5e8ae08f4704cb8279125416f2ad, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 8eb7ad07de1800546a484d070a3a6dc5, type: 2}
+  incomePerSecond: 16000
+  moveSpeed: 1.2
+  visualScale: 1

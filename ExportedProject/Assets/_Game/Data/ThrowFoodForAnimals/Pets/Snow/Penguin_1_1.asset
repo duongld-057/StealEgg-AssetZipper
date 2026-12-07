@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Penguin_1
+  m_EditorClassIdentifier:
+  id: pet_penguin_1
+  displayNameEn: Plum Penguin
+  displayNameRu: Сливовый пингвин
+  area: 4
+  rarity: 1
+  spawnZones:
+  - FoodZone_Winter
+  icon: {fileID: 21300000, guid: d4a2c41d2f0dba341bed4d9c14e634e6, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 1ba2d8c833290b444a4dab7a75eac1f7, type: 2}
+  incomePerSecond: 968995507466.7246
+  moveSpeed: 1.35
+  visualScale: 1

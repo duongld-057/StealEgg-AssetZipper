@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: ToxicRat
+  m_EditorClassIdentifier:
+  id: pet_toxic_rat
+  displayNameEn: Glow Rat
+  displayNameRu: Светящаяся крыса
+  area: 14
+  rarity: 4
+  spawnZones:
+  - FoodZone_NuclearWasteland
+  icon: {fileID: 21300000, guid: 63baea0e93f46ac4c8709c3dd21079c5, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 9dd525c7f9d74aa4c8d4f78c0f389fde, type: 2}
+  incomePerSecond: 2.5072405564585237E+20
+  moveSpeed: 1.5
+  visualScale: 1

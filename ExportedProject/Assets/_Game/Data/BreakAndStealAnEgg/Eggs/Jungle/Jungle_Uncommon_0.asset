@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Jungle_Uncommon
+  m_EditorClassIdentifier:
+  id: egg_jungle_uncommon
+  displayNameEn: Rainbow Egg
+  displayNameRu: Радужное яйцо
+  area: 3
+  tier: 1
+  hatchDurationSeconds: 120
+  rarePityAfter: 9
+  legendaryPityAfter: 27
+  mythicPityAfter: 80
+  icon: {fileID: 21300000, guid: 8e26a4a64a2219142b66df477d918e55, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 500a45bcaf89b8242a54477f73e37f85, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: c488ad3367d5c3a44a751101d199e113, type: 2}
+    weight: 32
+  - pet: {fileID: 11400000, guid: e604a4f355076704ab6ddd2fff2cbb4b, type: 2}
+    weight: 8
+  - pet: {fileID: 11400000, guid: 648f0a4a582fa774f9db653b9111f891, type: 2}
+    weight: 8
+  - pet: {fileID: 11400000, guid: 915213b9a4800f749886529f3f2380ee, type: 2}
+    weight: 7
+  - pet: {fileID: 11400000, guid: e2cc9d694b02f4448b816f4497faacb7, type: 2}
+    weight: 2.4
+  - pet: {fileID: 11400000, guid: 84d9459934e83aa4d8b7468cb4d229ca, type: 2}
+    weight: 0.6

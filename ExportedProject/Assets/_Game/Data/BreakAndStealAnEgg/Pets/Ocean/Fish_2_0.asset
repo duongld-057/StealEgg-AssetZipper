@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb001e3be9a46ab95a9d33b00edfb3d, type: 3}
+  m_Name: Fish_2
+  m_EditorClassIdentifier:
+  id: pet_fish_2
+  displayNameEn: Jackalope
+  displayNameRu: Джекалоп
+  area: 6
+  rarity: 2
+  icon: {fileID: 21300000, guid: efb7af62b9b11674cab0c4f4c221d4fe, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: e90eba4c087f64e4988b976e4a9c5375, type: 2}
+  incomePerSecond: 220
+  moveSpeed: 1.2
+  visualScale: 1

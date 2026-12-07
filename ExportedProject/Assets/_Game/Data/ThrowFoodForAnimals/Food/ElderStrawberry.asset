@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: ElderStrawberry
+  m_EditorClassIdentifier:
+  id: elder_strawberry
+  nameEn: Elder Strawberry
+  nameRu: Древняя клубника
+  price: 7E+20
+  tier: 11
+  rarity: 7
+  rarityLuckMultiplier: 30
+  icon: {fileID: 21300000, guid: d59e13534da586f4f8271e62c2843d6d, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 70d3daced8fc6d448858385e1dd41d0a, type: 2}

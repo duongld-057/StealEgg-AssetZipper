@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: LoadingAdsText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: LoadingAds
+  englishValue: "We're getting ad ready for you.\r\nThanks for your patience!\r"
+  russianValue: "Готовим рекламу к показу.\r\nСпасибо, что вы с нами!"
+  japaneseValue: "広告の準備をしています。\r\nご理解いただきありがとうございます！"
+  chineseValue: "我们正在为您准备广告。\r\n感谢您的耐心等待！"
+  turkishValue: "Reklamınızı hazırlıyoruz.\r\nSabırla beklediğiniz için teşekkürler!"
+  hindiValue: "हम आपके लिए विज्ञापन तैयार कर रहे हैं।\r\nधैर्य रखने के लिए धनयवाद!"
+  koreanValue: "광고를 준비 중입니다.\r\n기다려 주셔서 감사합니다!"
+  portuguese: "Estamos preparando o anúncio para você.\nObrigado pela sua paciência!"
+  indonesian: "Kami sedang menyiapkan iklan untuk Anda.\nTerima kasih atas kesabaran Anda!"
+  german: "Wir bereiten die Werbung für Sie vor.\nVielen Dank für Ihre Geduld!"
+  spanish: "Estamos preparando el anuncio para ti.\n¡Gracias por tu paciencia!"
+  italian: "Stiamo preparando l'annuncio per te.\nGrazie per la tua pazienza!"
+  ukrainian: "Готуємо рекламу для вас.\nДякуємо за ваше терпіння!"
+  polish: "Przygotowujemy reklamę dla Ciebie.\nDziękujemy za Twoją cierpliwość!"
+  french:

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Cow
+  m_EditorClassIdentifier:
+  id: pet_cow
+  displayNameEn: Cocoa Cow
+  displayNameRu: Какао-корова
+  area: 0
+  rarity: 3
+  spawnZones:
+  - FoodZone_Forest
+  icon: {fileID: 21300000, guid: bb954b879552f7245b4f37a408b86775, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 1e4dca5f493418e4b8494ef3b2951f1d, type: 2}
+  incomePerSecond: 7.192230933248645
+  moveSpeed: 1.6500001
+  visualScale: 1

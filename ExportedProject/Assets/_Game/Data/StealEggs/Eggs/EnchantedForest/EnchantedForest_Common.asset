@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: EnchantedForest_Common
+  m_EditorClassIdentifier:
+  id: egg_enchantedforest_common
+  displayNameEn: Common Enchanted Forest Egg
+  displayNameRu: Обычное яйцо зачарованного леса
+  area: 14
+  tier: 0
+  hatchDurationSeconds: 780
+  rarePityAfter: 10
+  legendaryPityAfter: 30
+  mythicPityAfter: 90
+  icon: {fileID: 21300000, guid: 0c440ee73362d9340a7bf99189e446c2, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 0779b7a6b8d33dc4c8245e6c97a875a6, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 2e9e8af6abe912c4b88ebf4c812a4ce2, type: 2}
+    weight: 31
+  - pet: {fileID: 11400000, guid: 070312436fb826c44976c778613bf147, type: 2}
+    weight: 31
+  - pet: {fileID: 11400000, guid: 848bcb95394096147b685549a62126f7, type: 2}
+    weight: 12.5
+  - pet: {fileID: 11400000, guid: 042e53eddfc219144ab865c29868b220, type: 2}
+    weight: 12.5
+  - pet: {fileID: 11400000, guid: df8ab46fff11ea742a5ac3b2242d08e4, type: 2}
+    weight: 3
+  - pet: {fileID: 11400000, guid: 4961663ba02a1df448a2ba4b0d95e1ec, type: 2}
+    weight: 3
+  - pet: {fileID: 11400000, guid: ef2fd8ead1f05034da80b5fbffda5572, type: 2}
+    weight: 3
+  - pet: {fileID: 11400000, guid: 7b0981375ab73b744b31130f9f66df67, type: 2}
+    weight: 1
+  - pet: {fileID: 11400000, guid: c1397c08f6082064d835aa061f24e0c1, type: 2}
+    weight: 1
+  - pet: {fileID: 11400000, guid: a75528c0dc0eda04198cebdffbe3a0c3, type: 2}
+    weight: 1
+  - pet: {fileID: 11400000, guid: 1da3b0d2570642040b2a7d34be7321d3, type: 2}
+    weight: 0.4
+  - pet: {fileID: 11400000, guid: 2ac0b7c5a4530fe4e99af07b328bd4e1, type: 2}
+    weight: 0.4
+  - pet: {fileID: 11400000, guid: 3ed40666f80e6c54ca5d4929da43207a, type: 2}
+    weight: 0.1
+  - pet: {fileID: 11400000, guid: c05012d6260f01f49b42ec416c759e3e, type: 2}
+    weight: 0.1

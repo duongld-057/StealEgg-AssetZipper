@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Elephant_4
+  m_EditorClassIdentifier:
+  id: pet_elephant_4
+  displayNameEn: Glacier Mammoth
+  displayNameRu: Ледниковый мамонт
+  area: 8
+  rarity: 5
+  spawnZones:
+  - FoodZone_ShadowRealm
+  icon: {fileID: 21300000, guid: 8b83a06e966ddfe409e79807c77a6517, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 17f1701fd0ba4cc4cb3a2b133e36c8ff, type: 2}
+  incomePerSecond: 2.8125000000000097E+18
+  moveSpeed: 1.5
+  visualScale: 1

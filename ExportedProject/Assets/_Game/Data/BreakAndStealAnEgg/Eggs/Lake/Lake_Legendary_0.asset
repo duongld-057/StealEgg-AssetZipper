@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Lake_Legendary
+  m_EditorClassIdentifier:
+  id: egg_lake_legendary
+  displayNameEn: Scorpion Egg
+  displayNameRu: Скорпионье яйцо
+  area: 1
+  tier: 4
+  hatchDurationSeconds: 60
+  rarePityAfter: 6
+  legendaryPityAfter: 18
+  mythicPityAfter: 50
+  icon: {fileID: 21300000, guid: 2e73a4d4240a0344e8257c3d96b00570, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: f6a5d6cd23b260541831dbbce0b075d6, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 5b14a537a648bf544922e098f66dcc62, type: 2}
+    weight: 1
+  - pet: {fileID: 11400000, guid: e1df763a03f3b11498a8929cae3c7b14, type: 2}
+    weight: 1
+  - pet: {fileID: 11400000, guid: 79d2e8fca195f6046b45bd15532e1765, type: 2}
+    weight: 8
+  - pet: {fileID: 11400000, guid: e839c7d297cdebf4c83791e75b271dfb, type: 2}
+    weight: 11
+  - pet: {fileID: 11400000, guid: df7be78b5a7d2674584133d31df72997, type: 2}
+    weight: 11
+  - pet: {fileID: 11400000, guid: 98c81108541e6634393bb26b61254683, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: e9d4ea539c93ae346b6c7e9e17db08c3, type: 2}
+    weight: 28
+  - pet: {fileID: 11400000, guid: fae91071357a80c43bc10f6d9f7673ec, type: 2}
+    weight: 10

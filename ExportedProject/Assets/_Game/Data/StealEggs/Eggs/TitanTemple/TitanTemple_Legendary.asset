@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: TitanTemple_Legendary
+  m_EditorClassIdentifier:
+  id: egg_titantemple_legendary
+  displayNameEn: Legendary Titan Temple Egg
+  displayNameRu: Легендарное яйцо храма титанов
+  area: 11
+  tier: 4
+  hatchDurationSeconds: 1020
+  rarePityAfter: 6
+  legendaryPityAfter: 18
+  mythicPityAfter: 50
+  icon: {fileID: 21300000, guid: 24cfeeaccd481574bb7efd3a01065370, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: c8201961eb7a2fc4289128972015b85b, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 2acb074951e67b344a91db68966b1100, type: 2}
+    weight: 8
+  - pet: {fileID: 11400000, guid: 80f46182d5bd7ab41899a7b71370cfd2, type: 2}
+    weight: 22
+  - pet: {fileID: 11400000, guid: c8d4e4b72781fe6478c471f9635cca90, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: 3ad63e2f21853964ab45f63ab6e95c4b, type: 2}
+    weight: 28
+  - pet: {fileID: 11400000, guid: 92408e8584675cc478d388c1e1c31c3f, type: 2}
+    weight: 10

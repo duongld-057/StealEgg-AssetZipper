@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: BlockRaccoon_FoodZone_HarvestFields
+  m_EditorClassIdentifier:
+  id: zonecopy_pet_block_raccoon_FoodZone_HarvestFields
+  displayNameEn: Meadow Masktail
+  displayNameRu: Полосатый хитрец долины
+  area: 0
+  rarity: 2
+  spawnZones:
+  - FoodZone_HarvestFields
+  icon: {fileID: 21300000, guid: 149a6287bbef6d74e93e26feafef01f0, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 0200270ab9a7da74e9395562c002deb2, type: 2}
+  incomePerSecond: 4.687499999999973E+18
+  moveSpeed: 1.5
+  visualScale: 1

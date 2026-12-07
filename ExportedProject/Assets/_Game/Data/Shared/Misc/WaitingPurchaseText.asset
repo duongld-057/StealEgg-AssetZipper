@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: WaitingPurchaseText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: WaitingPurchase
+  englishValue: "Waiting payment system response.\nThanks for your patience!"
+  russianValue: "Ждем ответ от платежной системы.\nСпасибо, что вы с нами!"
+  japaneseValue: "決済システムの応答を待っています。\r\nご理解いただきありがとうございます！"
+  chineseValue: "正在等待支付系统的响应。\r\n感谢您的耐心等待！"
+  turkishValue: "Ödeme sistemi yanıtı bekleniyor.\r\nSabırla beklediğiniz için teşekkürler!"
+  hindiValue: "भुगतान प्रणाली की प्रतिक्रिया की प्रतीक्षा हो रही है।\r\nधैर्य रखने के लिए धन्यवाद!"
+  koreanValue: "결제 시스템 응답을 기다리는 중입니다.\r\n기다려 주셔서 감사합니다!"
+  portuguese: "Aguardando resposta do sistema de pagamento.\nObrigado pela sua paciência!"
+  indonesian: "Menunggu respons sistem pembayaran.\nTerima kasih atas kesabaran Anda!"
+  german: "Warten auf Antwort des Zahlungssystems.\nVielen Dank für Ihre Geduld!"
+  spanish: "Esperando respuesta del sistema de pago.\n¡Gracias por tu paciencia!"
+  italian: "In attesa della risposta del sistema di pagamento.\nGrazie per la tua pazienza!"
+  ukrainian: "Чекаємо на відповідь платіжної системи.\nДякуємо за ваше терпіння!"
+  polish: "Oczekiwanie na odpowiedź systemu płatności.\nDziękujemy za Twoją cierpliwość!"
+  french:

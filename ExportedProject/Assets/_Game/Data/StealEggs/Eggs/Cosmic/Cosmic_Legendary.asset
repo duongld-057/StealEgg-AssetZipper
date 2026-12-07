@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: Cosmic_Legendary
+  m_EditorClassIdentifier:
+  id: egg_cosmic_legendary
+  displayNameEn: Legendary Cosmic Egg
+  displayNameRu: Легендарное космическое яйцо
+  area: 8
+  tier: 4
+  hatchDurationSeconds: 720
+  rarePityAfter: 6
+  legendaryPityAfter: 18
+  mythicPityAfter: 50
+  icon: {fileID: 21300000, guid: 6cb828ebfa734e746a9f538b1870bc46, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 2562718664d863d4585ca50724451c40, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 53022cfc792dc8b4abbf4408eb7b8677, type: 2}
+    weight: 22
+  - pet: {fileID: 11400000, guid: 0a8cc2f978d7e5a4c9cd36ea0fbd6d28, type: 2}
+    weight: 30
+  - pet: {fileID: 11400000, guid: 19cdb05e9de2b9a47a905da55873c144, type: 2}
+    weight: 14
+  - pet: {fileID: 11400000, guid: 0e1897479b8acaa42acec8ce834b5d5c, type: 2}
+    weight: 14
+  - pet: {fileID: 11400000, guid: 834ab26eb35f2ba4facc23a4805d8239, type: 2}
+    weight: 5
+  - pet: {fileID: 11400000, guid: a251d8dad2ae54044bb0cd25d96f66d7, type: 2}
+    weight: 5

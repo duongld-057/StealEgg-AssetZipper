@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb001e3be9a46ab95a9d33b00edfb3d, type: 3}
+  m_Name: Whale_1
+  m_EditorClassIdentifier:
+  id: pet_whale_1
+  displayNameEn: Whale 1
+  displayNameRu: Кит 1
+  area: 6
+  rarity: 4
+  icon: {fileID: 21300000, guid: 295916ab1a95c1b4896157e4769822a5, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 008c14a94e9d68441900b353c5631b1b, type: 2}
+  incomePerSecond: 30000
+  moveSpeed: 1.2
+  visualScale: 1

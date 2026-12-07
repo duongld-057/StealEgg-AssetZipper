@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: PurchaseWithoutConsumeText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: PurchaseWithoutConsume
+  englishValue: "Purchase without\nconsuming"
+  russianValue: "Купить без\nконсумирования"
+  japaneseValue: "消費せずに\r\n購入"
+  chineseValue: "不消耗\r\n购买"
+  turkishValue: "Tüketmeden\r\nsatın al"
+  hindiValue: "बिना उपयोग किए\r\nखरीदेंं"
+  koreanValue: "소비 없이\r\n구매"
+  portuguese: "Comprar sem\nconsumir"
+  indonesian: "Beli tanpa\nmenggunakan"
+  german: "Kaufen ohne\nVerwenden"
+  spanish: "Comprar sin\nconsumir"
+  italian: "Acquista senza\nconsumare"
+  ukrainian: "Купити без\nвикористання"
+  polish: "Kup bez\nkonsumpcji"
+  french:

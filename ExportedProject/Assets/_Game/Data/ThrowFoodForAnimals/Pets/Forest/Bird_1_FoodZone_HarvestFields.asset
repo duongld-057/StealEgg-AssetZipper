@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Bird_1_FoodZone_HarvestFields
+  m_EditorClassIdentifier:
+  id: zonecopy_pet_bird_1_FoodZone_HarvestFields
+  displayNameEn: Meadow Cedar Sparrow
+  displayNameRu: Кедровый воробей долины
+  area: 0
+  rarity: 0
+  spawnZones:
+  - FoodZone_HarvestFields
+  icon: {fileID: 21300000, guid: 5bf1de66b344dbd48a5882ccbc650c1e, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 0c369cbd98db68146b6e21389c90cc9f, type: 2}
+  incomePerSecond: 1.562499999999995E+18
+  moveSpeed: 1.6500001
+  visualScale: 1

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce6c04c147564c86b3a859cb5a00da7, type: 3}
+  m_Name: SpiritPanda
+  m_EditorClassIdentifier:
+  id: pet_spirit_panda
+  displayNameEn: Spirit Panda
+  displayNameRu: Панда-дух
+  area: 14
+  rarity: 3
+  icon: {fileID: 21300000, guid: 0c30d8a9f8c52734ca14fb3618df62d6, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 5afb1de462103894a8a12efb8b03e5f7, type: 2}
+  incomePerSecond: 200000000
+  moveSpeed: 1.5
+  visualScale: 1

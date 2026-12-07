@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: StarryFox_FoodZone_NuclearWasteland
+  m_EditorClassIdentifier:
+  id: zonecopy_pet_starry_fox_FoodZone_NuclearWasteland
+  displayNameEn: Fallout Starlit Fox
+  displayNameRu: Звёздная лисица пустоши
+  area: 14
+  rarity: 5
+  spawnZones:
+  - FoodZone_NuclearWasteland
+  icon: {fileID: 21300000, guid: af1b5aff8cea0eb40ba7396e1d498435, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: fa8931e8c7db0d345adc79ebc289b000, type: 2}
+  incomePerSecond: 2.968925324304977E+20
+  moveSpeed: 1.5
+  visualScale: 1

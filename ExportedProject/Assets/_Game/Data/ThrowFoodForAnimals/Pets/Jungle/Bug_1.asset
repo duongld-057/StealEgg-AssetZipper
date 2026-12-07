@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Bug
+  m_EditorClassIdentifier:
+  id: pet_bug
+  displayNameEn: Pearl Crawler
+  displayNameRu: Жемчужная гусеница
+  area: 3
+  rarity: 1
+  spawnZones:
+  - FoodZone_Jungle
+  icon: {fileID: 21300000, guid: 0ef975b6783cd754f98037ebd62f5a9b, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 1e221b1f19debff4fae41e36f1f48f58, type: 2}
+  incomePerSecond: 75509.93703850963
+  moveSpeed: 1.35
+  visualScale: 1

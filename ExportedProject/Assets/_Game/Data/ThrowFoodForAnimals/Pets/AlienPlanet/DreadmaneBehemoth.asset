@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: DreadmaneBehemoth
+  m_EditorClassIdentifier:
+  id: cursedcarnival_dreadmanebehemoth
+  displayNameEn: Dreadmane Behemoth
+  displayNameRu: Чудовище с гривой ужаса
+  area: 15
+  rarity: 5
+  spawnZones:
+  - FoodZone_CursedCarnival
+  icon: {fileID: 21300000, guid: d3636b10fa951eb488ace8ec58e72c4d, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 1db4dd403b7f4c846bdb8d56df8db1dd, type: 2}
+  incomePerSecond: 1.7578125E+21
+  moveSpeed: 1.5
+  visualScale: 1

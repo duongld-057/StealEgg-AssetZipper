@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2028675026, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: AdsNotReadyText
+  m_EditorClassIdentifier:
+  <Key>k__BackingField: AdsNotReady
+  englishValue: There was an issue playing the ad. You can continue the game.
+  russianValue: Не удалось показать рекламу. Вы можете продолжить играть.
+  japaneseValue: 広告の再生中に問題が発生しました。ゲームを続けてください。
+  chineseValue: "广告播放时出现了问题。\r\n您可以继续游戏。"
+  turkishValue: Reklam oynatılırken bir sorun oluştu. Oyuna devam edebilirsiniz.
+  hindiValue: विज्ञापन चलाने मे समसया आई है। आप खेल जारी रख सकते हैं।ं।
+  koreanValue: 광고 재생 중 문제가 발생했습니다. 게임을 계속하세요.
+  portuguese: Houve um problema ao reproduzir o anúncio. Você pode continuar jogando.
+  indonesian: Ada masalah saat memutar iklan. Anda bisa melanjutkan permainan.
+  german: Es gab ein Problem beim Abspielen der Werbung. Sie können das Spiel fortsetzen.
+  spanish: Hubo un problema al reproducir el anuncio. Puedes continuar el juego.
+  italian: Si è verificato un problema durante la riproduzione dell'annuncio. Puoi continuare a giocare.
+  ukrainian: Виникла проблема з відтворенням реклами. Ви можете продовжити гру.
+  polish: Wystąpił problem z odtworzeniem reklamy. Możesz kontynuować grę.
+  french:

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: TrallaleroTralala
+  m_EditorClassIdentifier:
+  id: pet_brainrot_trallalero_tralala
+  displayNameEn: Sneaker Shark
+  displayNameRu: Акула в кроссовках
+  area: 9
+  rarity: 2
+  spawnZones: []
+  icon: {fileID: 21300000, guid: c1e97a2fe08e26e4a97c815456fff7d5, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 4e3abe2dc4b8eda4f815a405231c5f37, type: 2}
+  incomePerSecond: 100000
+  moveSpeed: 1.65
+  visualScale: 0.65

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Frog_1
+  m_EditorClassIdentifier:
+  id: pet_frog_1
+  displayNameEn: Reed Hopper
+  displayNameRu: Камышовая квакша
+  area: 1
+  rarity: 0
+  spawnZones:
+  - FoodZone_Savanna
+  icon: {fileID: 21300000, guid: 178831398f8fcec4997e0c919ad624c5, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 35f82926361f16546853d951e0dba9e8, type: 2}
+  incomePerSecond: 79.99999999999997
+  moveSpeed: 1.6500001
+  visualScale: 1

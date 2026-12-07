@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb001e3be9a46ab95a9d33b00edfb3d, type: 3}
+  m_Name: Gorilla_1
+  m_EditorClassIdentifier:
+  id: pet_gorilla_1
+  displayNameEn: Trumpetfish
+  displayNameRu: Рыба-труба
+  area: 3
+  rarity: 2
+  icon: {fileID: 21300000, guid: 6ed656709451ebc45a1feb4b93e99a7f, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 2ced6e92aec8f98409f028457235009b, type: 2}
+  incomePerSecond: 90
+  moveSpeed: 1.5
+  visualScale: 1

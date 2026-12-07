@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: SunwheelTart
+  m_EditorClassIdentifier:
+  id: sunwheel_tart
+  nameEn: Sunwheel Tart
+  nameRu: Солнечный тарт
+  price: 4.4E+28
+  tier: 19
+  rarity: 12
+  rarityLuckMultiplier: 1402
+  icon: {fileID: 21300000, guid: 93ed353d0e8422443b43593509fa2c42, type: 2}
+  prefab: {fileID: 1709254077376921, guid: c2142298c8bcbe7448f3bd2c6fff6ae3, type: 2}

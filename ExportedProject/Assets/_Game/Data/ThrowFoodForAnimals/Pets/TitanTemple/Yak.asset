@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: Yak
+  m_EditorClassIdentifier:
+  id: reference_yak
+  displayNameEn: Mountain Shaggy
+  displayNameRu: Горный лохмач
+  area: 11
+  rarity: 2
+  spawnZones:
+  - FoodZone_Mountains
+  icon: {fileID: 21300000, guid: 84cd3f5bde562e546b06d1822bd150f1, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: b658024cd733a0f4d8f92e0e064907fd, type: 2}
+  incomePerSecond: 1800000000
+  moveSpeed: 1.5
+  visualScale: 1

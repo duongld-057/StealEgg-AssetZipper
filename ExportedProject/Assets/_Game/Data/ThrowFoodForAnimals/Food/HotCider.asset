@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: HotCider
+  m_EditorClassIdentifier:
+  id: hot_cider
+  nameEn: Hot Cider
+  nameRu: Горячий сидр
+  price: 4.1E+25
+  tier: 15
+  rarity: 9
+  rarityLuckMultiplier: 162
+  icon: {fileID: 21300000, guid: 73408c6a6a6982d48a22ca7c5e04726b, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 00ddd7549d891c145ac6c829fe339b40, type: 2}

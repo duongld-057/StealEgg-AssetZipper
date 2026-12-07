@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: LanternPangolin
+  m_EditorClassIdentifier:
+  id: eclipsekingdom_lanternpangolin
+  displayNameEn: Lantern Pangolin
+  displayNameRu: Панголин-фонарь
+  area: 16
+  rarity: 1
+  spawnZones:
+  - FoodZone_EclipseKingdom
+  icon: {fileID: 21300000, guid: 4e7cbb7c9b252854a90c44e8a3a372ae, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: c675be3d69312794686bc20d45c49baa, type: 2}
+  incomePerSecond: 1.45612507767317E+21
+  moveSpeed: 1.5
+  visualScale: 1

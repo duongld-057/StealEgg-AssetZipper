@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05d4cd04c3f742b07d89c187cdafd24, type: 3}
+  m_Name: Demon_Uncommon
+  m_EditorClassIdentifier:
+  id: egg_demon_uncommon
+  displayNameEn: Uncommon Demon Egg
+  displayNameRu: Необычное демоническое яйцо
+  area: 13
+  tier: 1
+  hatchDurationSeconds: 780
+  rarePityAfter: 9
+  legendaryPityAfter: 27
+  mythicPityAfter: 80
+  icon: {fileID: 21300000, guid: 17a05e103473fd842b728063c1c01224, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 24f5bb6fc16298f4389c31f18d90482e, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 6e7fba4766e35b144ad149574792a566, type: 2}
+    weight: 42
+  - pet: {fileID: 11400000, guid: afeb30484bc52eb4ea0d0d6698084e9c, type: 2}
+    weight: 16
+  - pet: {fileID: 11400000, guid: ac6831acc98074f4594953c5ad9616c8, type: 2}
+    weight: 7
+  - pet: {fileID: 11400000, guid: df8e23137c44804418bcb1471b64abcf, type: 2}
+    weight: 1.2
+  - pet: {fileID: 11400000, guid: cf43cbfd5f720a545b16a5e435fb0566, type: 2}
+    weight: 1.2
+  - pet: {fileID: 11400000, guid: 35b1848cc5eedbf499bb12a5892935d7, type: 2}
+    weight: 0.3
+  - pet: {fileID: 11400000, guid: 277126c4607d5334f9f9cd66d273c43b, type: 2}
+    weight: 0.3

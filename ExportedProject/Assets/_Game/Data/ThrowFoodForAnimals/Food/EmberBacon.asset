@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: EmberBacon
+  m_EditorClassIdentifier:
+  id: ember_bacon
+  nameEn: Ember Bacon
+  nameRu: Огненный бекон
+  price: 1.8E+19
+  tier: 10
+  rarity: 6
+  rarityLuckMultiplier: 22
+  icon: {fileID: 21300000, guid: 33df1aade14cc9f4c81e5523fa19ea88, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 15ede495a5046dd4ea53093b46fae978, type: 2}

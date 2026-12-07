@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b3158f90f698e36080d915205ab445, type: 3}
+  m_Name: GhostPopcorn
+  m_EditorClassIdentifier:
+  id: ghost_popcorn
+  nameEn: Ghost Popcorn
+  nameRu: Призрачный попкорн
+  price: 3.6E+27
+  tier: 18
+  rarity: 11
+  rarityLuckMultiplier: 648
+  icon: {fileID: 21300000, guid: 131d2c520d926e74b957f98cc695905e, type: 2}
+  prefab: {fileID: 1709254077376921, guid: c79b6e9a8844f9047b5c6439ccec3c16, type: 2}

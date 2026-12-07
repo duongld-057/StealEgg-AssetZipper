@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08aeec8e1b51db13a8892554c51a4dbf, type: 3}
+  m_Name: Stormlands_Common
+  m_EditorClassIdentifier:
+  id: egg_stormlands_common
+  displayNameEn: Common Stormlands Egg
+  displayNameRu: Обычное яйцо грозовых земель
+  area: 16
+  tier: 0
+  hatchDurationSeconds: 545
+  rarePityAfter: 10
+  legendaryPityAfter: 30
+  mythicPityAfter: 90
+  icon: {fileID: 21300000, guid: 3bb993454215e66429e1320ef9f09bed, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 239ca4d670d941c47980a0c8531c1424, type: 2}
+  petDrops:
+  - pet: {fileID: 11400000, guid: 937cc840d4376cb41b04f7ff2f047a50, type: 2}
+    weight: 49.778
+  - pet: {fileID: 11400000, guid: d9b24e83dafa84b4d95c25f76632db4c, type: 2}
+    weight: 25.341
+  - pet: {fileID: 11400000, guid: 0cbba184574e09244ad0359767c595bb, type: 2}
+    weight: 11.409
+  - pet: {fileID: 11400000, guid: 761c3ad3874e3bf428fa7ba021254292, type: 2}
+    weight: 5.137
+  - pet: {fileID: 11400000, guid: 949f81f6b2bc1d647a9c87b86d93ab22, type: 2}
+    weight: 4.43
+  - pet: {fileID: 11400000, guid: d455ea3f46b01194ab25cf2b095e2dbf, type: 2}
+    weight: 1.768
+  - pet: {fileID: 11400000, guid: b0810583d37455a41802fbab2f94404f, type: 2}
+    weight: 1.485
+  - pet: {fileID: 11400000, guid: 051083e905ba60147aa149288b64523f, type: 2}
+    weight: 0.652

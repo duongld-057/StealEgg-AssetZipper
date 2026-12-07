@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: HellFrog
+  m_EditorClassIdentifier:
+  id: throwfood_hellfrog
+  displayNameEn: Tusktoad
+  displayNameRu: Клыкастая жаба
+  area: 5
+  rarity: 2
+  spawnZones:
+  - FoodZone_Hell
+  icon: {fileID: 21300000, guid: a9b5497ea97d9f94f92b5d8de46a0379, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: ee522e646e518ac4abc5b859644f417b, type: 2}
+  incomePerSecond: 6020561713201743
+  moveSpeed: 1.5
+  visualScale: 1

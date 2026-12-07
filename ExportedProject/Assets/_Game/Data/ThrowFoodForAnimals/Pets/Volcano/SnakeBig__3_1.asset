@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: SnakeBig__3
+  m_EditorClassIdentifier:
+  id: pet_snakebig__3
+  displayNameEn: Vine Python
+  displayNameRu: Лиановый питон
+  area: 5
+  rarity: 3
+  spawnZones:
+  - FoodZone_Hell
+  icon: {fileID: 21300000, guid: 758c94f5e8fb5e2409ae056ae15bf12c, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 2272ef734b11dc247821d560193c2aa2, type: 2}
+  incomePerSecond: 4330127018922187
+  moveSpeed: 1.2
+  visualScale: 1

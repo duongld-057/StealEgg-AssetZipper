@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb001e3be9a46ab95a9d33b00edfb3d, type: 3}
+  m_Name: EnchantedBlueJay
+  m_EditorClassIdentifier:
+  id: pet_enchanted_blue_jay
+  displayNameEn: Enchanted Bluejay
+  displayNameRu: Зачарованная сойка
+  area: 14
+  rarity: 1
+  icon: {fileID: 21300000, guid: dac49c474b42efa49b0f8570bc949cd2, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: dc26cee2a26d6ad4ba0f8993fad82bab, type: 2}
+  incomePerSecond: 40000000
+  moveSpeed: 1.5
+  visualScale: 1

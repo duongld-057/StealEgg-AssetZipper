@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7e270199242dae5fb931f93f32d2d3, type: 3}
+  m_Name: CrocodileTower_FoodZone_NuclearWasteland
+  m_EditorClassIdentifier:
+  id: zonecopy_pet_crocodile_tower_FoodZone_NuclearWasteland
+  displayNameEn: Fallout Crocodile Crew
+  displayNameRu: Крокодилья команда пустоши
+  area: 14
+  rarity: 3
+  spawnZones:
+  - FoodZone_NuclearWasteland
+  icon: {fileID: 21300000, guid: b1280ef1944387840afb8e354b89eb8e, type: 2}
+  worldPrefab: {fileID: 1709254077376921, guid: 24469e7a1facd414d8d2fcf6d3834d24, type: 2}
+  incomePerSecond: 1.7880903702614652E+20
+  moveSpeed: 1.5
+  visualScale: 1
