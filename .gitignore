@@ -5,3 +5,5 @@ ExportedProject/Logs/
 ExportedProject/UserSettings/
 __pycache__/
 *.pyc
+tools/
+AuxiliaryFiles/
