@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed2e4a12663e9ec603f6a9f8aa03f12a, type: 3}
+  m_Name: ThrowBotSettings
+  m_EditorClassIdentifier:
+  spawnOnStart: 1
+  bases:
+  - penCenter: {x: -22, y: 0, z: -15}
+    throwX: -7.5
+  - penCenter: {x: 22, y: 0, z: -15}
+    throwX: 7.5
+  barOffset: {x: 8.5, y: 10.8}
+  shopOffset: {x: 6.35, y: 11.3}
+  foodShopPrefab: {fileID: 1709254077376921, guid: 66ee105ab16e0634e8352b00eee389d3, type: 2}
+  nicknames:
+  - ProGamer228
+  - Nastya_Cat
+  - Dimon4ik
+  - xX_Killer_Xx
+  - Lizka777
+  - MegaBoss
+  - Artem_Pro
+  - Kirill2013
+  - SuperMax
+  - Sonya_Star
+  - TurboVanya
+  - Pixel_Fox
+  - DarkNinja
+  - Milana_YT
+  - EgorPlay
+  - Kotik_Mur
+  nicknamesRu:
+  - Кирюха2013
+  - Настя_Котик
+  - Димон
+  - Лизка777
+  - МегаБосс
+  - Артем_Про
+  - СуперМакс
+  - Соня_Звезда
+  - ТурбоВаня
+  - Ночной_Ниндзя
+  - Милашка
+  - Егорка
+  - Котик_Мур
+  - Влад_Тащер
+  - Пушистик
+  - Бобер228
+  moveSpeedFactor: 0.92
+  workoutSeconds: {x: 8, y: 18}
+  sliderSkill: {x: 0.35, y: 1}
+  browseShopChance: 0.25
+  incomeMultiplier: 3
+  workoutMultiplier: 1.5
+  maxPetsInPen: 8
+  startPowerFactor: {x: 0.55, y: 1.3}
+  startPets: {x: 2, y: 5}

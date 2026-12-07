@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d017f451dba2765c103aadea3a8263, type: 3}
+  m_Name: PetIndexZones
+  m_EditorClassIdentifier:
+  entries:
+  - zone: FoodZone_Forest
+    area: 0
+    nameEn: Forest
+    nameRu: Лес
+    banner: {fileID: 21300000, guid: ea5f093384c346b4d807b25de5e9829f, type: 2}
+  - zone: FoodZone_Savanna
+    area: 1
+    nameEn: Savanna
+    nameRu: Саванна
+    banner: {fileID: 21300000, guid: be7f964ccdea21446b70672e5b4bcc78, type: 2}
+  - zone: FoodZone_Desert
+    area: 2
+    nameEn: Desert
+    nameRu: Пустыня
+    banner: {fileID: 21300000, guid: 3cf65c1ce0d1ceb48b5494475d88a0bb, type: 2}
+  - zone: FoodZone_Jungle
+    area: 3
+    nameEn: Jungle
+    nameRu: Джунгли
+    banner: {fileID: 21300000, guid: 72e4ddc04f3560741ad73463a7ce26d7, type: 2}
+  - zone: FoodZone_Ocean
+    area: 6
+    nameEn: Ocean
+    nameRu: Океан
+    banner: {fileID: 21300000, guid: 0642a564d2cb6de48b3a4c0415f4de76, type: 2}
+  - zone: FoodZone_Mountains
+    area: 11
+    nameEn: Mountains
+    nameRu: Горы
+    banner: {fileID: 21300000, guid: b60c1624fa08af546a0f48a7d445f01e, type: 2}
+  - zone: FoodZone_Taiga
+    area: 14
+    nameEn: Taiga
+    nameRu: Тайга
+    banner: {fileID: 21300000, guid: 8aa7dc5c52857b84cba57680a44f7b3f, type: 2}
+  - zone: FoodZone_Winter
+    area: 4
+    nameEn: Winter
+    nameRu: Зима
+    banner: {fileID: 21300000, guid: 7f1d98eda31012b43ade6194439ef80a, type: 2}
+  - zone: FoodZone_PrehistoricForest
+    area: 7
+    nameEn: Prehistoric Forest
+    nameRu: Доисторический лес
+    banner: {fileID: 21300000, guid: 0567be0069582f943bdc9574d9a21ae5, type: 2}
+  - zone: FoodZone_DeepWaters
+    area: 6
+    nameEn: Deep Waters
+    nameRu: Морские глубины
+    banner: {fileID: 21300000, guid: f140a575fe57ff64ea54dadabed6a1e2, type: 2}
+  - zone: FoodZone_Hell
+    area: 5
+    nameEn: Hell
+    nameRu: Ад
+    banner: {fileID: 21300000, guid: ae2659b8fff647b428e89b0302efe145, type: 2}
+  - zone: FoodZone_AncientRuins
+    area: 11
+    nameEn: Ancient Ruins
+    nameRu: Древние руины
+    banner: {fileID: 21300000, guid: 627338be37bb64847ad4749261b1e753, type: 2}
+  - zone: FoodZone_MythicalParadise
+    area: 10
+    nameEn: Mythical Paradise
+    nameRu: Мифический рай
+    banner: {fileID: 21300000, guid: d545ef73528681148b43f7e0841f0046, type: 2}
+  - zone: FoodZone_ShadowRealm
+    area: 8
+    nameEn: Shadow Realm
+    nameRu: Царство теней
+    banner: {fileID: 21300000, guid: 929656956a82fbe4f814bce8d9d7135d, type: 2}
+  - zone: FoodZone_HarvestFields
+    area: 0
+    nameEn: Harvest Fields
+    nameRu: Поля урожая
+    banner: {fileID: 21300000, guid: 583430cd1edec584fad4ede94bb1519f, type: 2}
+  - zone: FoodZone_PhantomHarbor
+    area: 12
+    nameEn: Phantom Harbor
+    nameRu: Призрачная гавань
+    banner: {fileID: 21300000, guid: 4a7f5cbef9dd89c45b225902e7def2b3, type: 2}
+  - zone: FoodZone_NuclearWasteland
+    area: 14
+    nameEn: Nuclear Wasteland
+    nameRu: Радиоактивная пустошь
+    banner: {fileID: 21300000, guid: f4b0e4892ce77614b9a63025544a95df, type: 2}
+  - zone: FoodZone_CursedCarnival
+    area: 15
+    nameEn: Cursed Carnival
+    nameRu: Проклятый карнавал
+    banner: {fileID: 21300000, guid: b1c6b7af040007d438c125b978875667, type: 2}
+  - zone: FoodZone_EclipseKingdom
+    area: 16
+    nameEn: Eclipse Kingdom
+    nameRu: Королевство затмения
+    banner: {fileID: 21300000, guid: 04c9825d938b4d248b84f73cd6a49b2a, type: 2}
+  - zone: PetEggOnly
+    area: 0
+    nameEn: Golden Egg
+    nameRu: Золотое яйцо
+    banner: {fileID: 21300000, guid: ad77550c54e464e439990ebe07cc43f6, type: 2}

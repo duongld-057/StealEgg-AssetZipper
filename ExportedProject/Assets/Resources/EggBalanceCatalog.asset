@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8823d75d77d448f50fd5b6d3fb1c76ae, type: 3}
+  m_Name: EggBalanceCatalog
+  m_EditorClassIdentifier:
+  zones:
+  - area: 0
+    eggs:
+    - {fileID: 11400000, guid: d05a72dbdb132294bb2990e69106e8a1, type: 2}
+    - {fileID: 11400000, guid: 379e02563a4f6124db873e6de409bdf8, type: 2}
+    - {fileID: 11400000, guid: 14d3c4dfd9a260e48812e0c27a36f3ab, type: 2}
+    - {fileID: 11400000, guid: 01fdc76dd8e964648932db8249a98608, type: 2}
+    - {fileID: 11400000, guid: a73ae4498f5f2cf4fb1479894dd97331, type: 2}
+  - area: 1
+    eggs:
+    - {fileID: 11400000, guid: 283871170648f5d4d9da5d6b2bc75ae1, type: 2}
+    - {fileID: 11400000, guid: bcb323489fdde914c8b096b1449a31a8, type: 2}
+    - {fileID: 11400000, guid: 2e62ec2785523c7489963dd581efbb9c, type: 2}
+    - {fileID: 11400000, guid: 239aa09262573674fb6a63c58ea753da, type: 2}
+    - {fileID: 11400000, guid: 30b66904aa36c1a429e7063f7870c9bb, type: 2}
+  - area: 2
+    eggs:
+    - {fileID: 11400000, guid: 6fa6e76415e39354498bb4943cce83b7, type: 2}
+    - {fileID: 11400000, guid: d61ea6b46a6b16f468e61143587c36b4, type: 2}
+    - {fileID: 11400000, guid: cfe1a2574aa026440aad7d42e8d167c4, type: 2}
+    - {fileID: 11400000, guid: 2ab69648fbf35de4dbaff83d952f457d, type: 2}
+    - {fileID: 11400000, guid: 61a230aa99c2a83418e195c68b28f84f, type: 2}
+  - area: 3
+    eggs:
+    - {fileID: 11400000, guid: fd983a3c43eaebd4d9205e8e84335bc0, type: 2}
+    - {fileID: 11400000, guid: c8203037bfe59e042b1dfdf596273e88, type: 2}
+    - {fileID: 11400000, guid: 716f8e3cb76195d498d51908332870de, type: 2}
+    - {fileID: 11400000, guid: c46f8a12b52aa604d8bb57915948188a, type: 2}
+    - {fileID: 11400000, guid: ad852ab575a4ae941bf7454a306794c1, type: 2}
+  - area: 4
+    eggs:
+    - {fileID: 11400000, guid: b00df651cbb06094ab5896d3914f03a1, type: 2}
+    - {fileID: 11400000, guid: 0e2c8fb5bbde703489f35a7b258fd898, type: 2}
+    - {fileID: 11400000, guid: b0d1637cf2d2c8746b7bc41aa23dac57, type: 2}
+    - {fileID: 11400000, guid: c47145985739e9a4c903a06fe5a0b0c4, type: 2}
+    - {fileID: 11400000, guid: f4fa32b9070c65f4f894ee807a134654, type: 2}
+  - area: 5
+    eggs:
+    - {fileID: 11400000, guid: 1406d5d5a89400f4283a709fa8d7e364, type: 2}
+    - {fileID: 11400000, guid: 42a40786fba6d534c9dfc30b8cb955bf, type: 2}
+    - {fileID: 11400000, guid: b337da20dfb9fd84d84598e4c3a36b03, type: 2}
+    - {fileID: 11400000, guid: 7e226f5ec187e0d43b7294d5b5007436, type: 2}
+    - {fileID: 11400000, guid: 75620f7f69716fa47b9dff295e08aa31, type: 2}
+  - area: 6
+    eggs:
+    - {fileID: 11400000, guid: 94a4ca4144256024aa1e298aac92858d, type: 2}
+    - {fileID: 11400000, guid: e6a1d09f5cce8b54a9ea7002755cdc9e, type: 2}
+    - {fileID: 11400000, guid: 47790b4292df960469379dadd025c027, type: 2}
+    - {fileID: 11400000, guid: d171d02185ed7a0418b5bf7d2b422ffb, type: 2}
+    - {fileID: 11400000, guid: 3f77f7a3471e2e946b88555a0f189049, type: 2}
+  - area: 7
+    eggs:
+    - {fileID: 11400000, guid: a9a7cd9cd43d0a640876c63ee8022d69, type: 2}
+    - {fileID: 11400000, guid: 620b13e8d028059438a49e35eff4c420, type: 2}
+    - {fileID: 11400000, guid: b1c61e95710b96e4b8f338947123e53d, type: 2}
+    - {fileID: 11400000, guid: 301dd28c669d3a542b8e1cf751dc9e44, type: 2}
+    - {fileID: 11400000, guid: 5de1d1b79391b1b4daaa885177b9824d, type: 2}
+  - area: 8
+    eggs:
+    - {fileID: 11400000, guid: 8795ce7bcf53c0c459f087e3b307825c, type: 2}
+    - {fileID: 11400000, guid: 9aac1a2e2f7ea8e43bac310a473818c4, type: 2}
+    - {fileID: 11400000, guid: 4a72ade11384ca848aab85eef6aea7d2, type: 2}
+    - {fileID: 11400000, guid: f17d84169e37c694e9c207b229c5bf85, type: 2}
+    - {fileID: 11400000, guid: cbbb40774586fab48b4425615f7f63c4, type: 2}
+  - area: 9
+    eggs:
+    - {fileID: 11400000, guid: d51cde1a2a8b5504b96fc8620d97710c, type: 2}
+  - area: 10
+    eggs:
+    - {fileID: 11400000, guid: 413d4812bdee18f4db7c7dad4b48c556, type: 2}
+    - {fileID: 11400000, guid: 51b60014c8fa67c42b1ada0f3d836b6d, type: 2}
+    - {fileID: 11400000, guid: f57fc75f4164cc740a4154f6b2249865, type: 2}
+    - {fileID: 11400000, guid: 20dc45dacbe1a3944aa281c6765d3fdc, type: 2}
+    - {fileID: 11400000, guid: 6420f83fe47051d409ab3d7b304441a3, type: 2}
+  - area: 11
+    eggs:
+    - {fileID: 11400000, guid: c21bfa13a17699148922e7ba034381b6, type: 2}
+    - {fileID: 11400000, guid: f21a448f1a135314599bf7b4a4c28c44, type: 2}
+    - {fileID: 11400000, guid: e8d5bd84a0c81c34f92bd128dd6a2f0c, type: 2}
+    - {fileID: 11400000, guid: 99540c9722aae124eb3e27dd2850df38, type: 2}
+    - {fileID: 11400000, guid: a5d6a24ede5e9b246937bb8e886567ec, type: 2}
+  - area: 12
+    eggs:
+    - {fileID: 11400000, guid: e74ba2315bd5de248872d17cfdd62100, type: 2}
+    - {fileID: 11400000, guid: d5293b82d8c5f294d891713e645e1416, type: 2}
+    - {fileID: 11400000, guid: f1b62fc25cf410c458f5e6a45ed6b91e, type: 2}
+    - {fileID: 11400000, guid: a8c3fe564e0d0ba4c93e1e794e6777f6, type: 2}
+    - {fileID: 11400000, guid: 7426449895289fc48adeeee8a7a0a1c2, type: 2}
+  - area: 13
+    eggs:
+    - {fileID: 11400000, guid: 3c5090200f869ac49b6fb341b9507a99, type: 2}
+    - {fileID: 11400000, guid: f66b013d9b6edf04f8e1c925c06707ee, type: 2}
+    - {fileID: 11400000, guid: 4d4597c04a245474590d04adbf85cb60, type: 2}
+    - {fileID: 11400000, guid: 608f71b6c24a42e45bec4fb958ca26f2, type: 2}
+    - {fileID: 11400000, guid: 0833863623cbec44d92e546ca901efa4, type: 2}
+  - area: 14
+    eggs:
+    - {fileID: 11400000, guid: 1a4a29511d7026941a329edea0b2e155, type: 2}
+    - {fileID: 11400000, guid: fff468543501b4647b759f7c0a802ef7, type: 2}
+    - {fileID: 11400000, guid: c16aaa13c4f05844992be5a05815a766, type: 2}
+    - {fileID: 11400000, guid: 2dd138c497dcd704981ee7940df9dcfd, type: 2}
+    - {fileID: 11400000, guid: 06021e859fb1ca0468ead4de16e4fd8d, type: 2}
+  - area: 15
+    eggs:
+    - {fileID: 11400000, guid: 02bd283aa9835244e9cd249fdc4c444c, type: 2}
+    - {fileID: 11400000, guid: 504060538de5cb843bd03de2afdd2d8e, type: 2}
+    - {fileID: 11400000, guid: ce88bfea1544d9942959d0afc4cc7e3f, type: 2}
+    - {fileID: 11400000, guid: bb48ee84037388544a49ee4a1602ca94, type: 2}
+    - {fileID: 11400000, guid: 9757eccbb204a1f49a442fd6a785eb84, type: 2}
+  - area: 16
+    eggs:
+    - {fileID: 11400000, guid: 6f864f363c65de549884b031b9e41e87, type: 2}
+    - {fileID: 11400000, guid: 58838e86b052a1e4e94e7af7f4f006a7, type: 2}
+    - {fileID: 11400000, guid: cf1a312d79ce3f244a91bb6a0cdecf9b, type: 2}
+    - {fileID: 11400000, guid: a9f0bc85ddaa5bb45bbcdd2bd5cbdd67, type: 2}
+    - {fileID: 11400000, guid: 1ad1c47efddb0b741884fbbb4c74211c, type: 2}

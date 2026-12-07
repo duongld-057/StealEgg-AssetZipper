@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2297a4c24f72d3a1fdea8f23599d416f, type: 3}
+  m_Name: EggBreakEffects
+  m_EditorClassIdentifier:
+  eggLabelRadius: 25
+  petLabelRadius: 35
+  hitEffect: {fileID: 1709254077376921, guid: 99e69828572e8bb45880e52c4a6b6586, type: 2}
+  hitEffectScale: 0.45
+  hitFlashAlpha: 0.85
+  hitFlashDuration: 0.16
+  chargeDuration: 2.4
+  chargeRaysEffect: {fileID: 1709254077376921, guid: 2122f0eb8e0734944a604c5548781159, type: 2}
+  chargeRaysScale: 0.8
+  chargeSparkleEffect: {fileID: 1709254077376921, guid: 18b0409fc42ad674caa1f8a6234da6fb, type: 2}
+  chargeSparkleScale: 0.8
+  chargePulseScale: 0.12
+  popEffectsByRarity:
+  - {fileID: 1709254077376921, guid: 623166f1ad10b8c4e9d524a8fc60c078, type: 2}
+  - {fileID: 1709254077376921, guid: 623166f1ad10b8c4e9d524a8fc60c078, type: 2}
+  - {fileID: 1709254077376921, guid: 055af7c62c8720c4695e2f84747e3075, type: 2}
+  - {fileID: 1709254077376921, guid: 52e3aab4e7e65ed49aafef5b33be53f3, type: 2}
+  - {fileID: 1709254077376921, guid: 094472ecf16dd77448b15184d810ae02, type: 2}
+  - {fileID: 1709254077376921, guid: 094472ecf16dd77448b15184d810ae02, type: 2}
+  popEffectScale: 0.9
+  confettiFromRarity: 3
+  confettiEffect: {fileID: 1709254077376921, guid: b1b42eaecff5e614b93f8476bc82948e, type: 2}
+  confettiScale: 0.8
+  petSparkleEffect: {fileID: 1709254077376921, guid: 3942440242ad0a749a3baa4c9d50b4ba, type: 2}
+  petSparkleScale: 0.7
+  petSparkleDuration: 2.2
+  cameraShakeDuration: 0.18
+  cameraShakeIntensity: 0.08
+  cameraShakeDistance: 12

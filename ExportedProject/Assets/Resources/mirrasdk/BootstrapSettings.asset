@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1123764044, guid: 81572e05308e108c9dd7d17ba9aa10c5, type: 3}
+  m_Name: BootstrapSettings
+  m_EditorClassIdentifier:
+  <RuntimePlatform>k__BackingField: 9
+  <RuntimeAssets>k__BackingField: {fileID: 11400000, guid: 109d846cf4ee9904dbe962f3e201fe1f, type: 2}
+  <AndroidAdsProvider>k__BackingField: 0
+  <AndroidPaymentsProvider>k__BackingField: 0
+  <AndroidEventsReporterProvider>k__BackingField: 0
+  <IOSAdsProvider>k__BackingField: 0
+  <IOSPaymentsProvider>k__BackingField: 0
+  <IOSEventsReporterProvider>k__BackingField: 0
