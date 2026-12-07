@@ -1,0 +1,95 @@
+{
+"\u041f\u0449\u043a\u0448\u0434\u0434\u0444": [
+"GorillaIdle",
+"GorillaRun"
+],
+"Yetty_0": [
+"YettyIdle",
+"YettyRun"
+],
+"Demon": [
+"DemonIdle",
+"DemonRun"
+],
+"Himera": [
+"HimeraWalk"
+],
+"Cylinder": [
+"Snake_Walk"
+],
+"Mamoth": [
+"Mamoth_Walk"
+],
+"SpaceGuard": [
+"SpaceGuard"
+],
+"Mole": [
+"Mole_Walk"
+],
+"Gydra": [
+"Gydra_Walk"
+],
+"Angel": [
+"AngelIdle",
+"AngelRun"
+],
+"Crab": [
+"Crab_Walk"
+],
+"CosmicLionGuardian": [
+"CosmicLionGuardianRun",
+"CosmicLionGuardianSleep"
+],
+"Chicken_0": [
+"ChickenIdle",
+"ChickenRun"
+],
+"Dinosaur": [
+"DinosaurIdle",
+"DinosaurRun"
+],
+"Tiger": [
+"TigerIdle",
+"TigerRun"
+],
+"Void.001": [
+"VoidIdle",
+"VoidRun"
+],
+"Goose": [
+"GooseIdle",
+"GooseRun"
+],
+"Yetty": [
+"YettyIdle",
+"YettyRun"
+],
+"Shark": [
+"SharkIdle",
+"SharkRun"
+],
+"Dragon": [
+"DragonIdle",
+"DragonRun"
+],
+"Scorpio": [
+"ScorpioIdle",
+"ScorpioRun"
+],
+"ThunderBehemoth": [
+"Run",
+"Sleep"
+],
+"SakuraTider": [
+"SakuraTigerIdle",
+"SakuraTigerRun"
+],
+"ObsidianDrake": [
+"Run_0",
+"Sleep_0"
+],
+"Chicken": [
+"ChickenIdle",
+"ChickenRun"
+]
+}
