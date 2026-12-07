@@ -1,8 +1,8 @@
 .DS_Store
-ExportedProject/Library/
-ExportedProject/Temp/
-ExportedProject/Logs/
-ExportedProject/UserSettings/
+StealEgg/Library/
+StealEgg/Temp/
+StealEgg/Logs/
+StealEgg/UserSettings/
 __pycache__/
 *.pyc
 tools/
