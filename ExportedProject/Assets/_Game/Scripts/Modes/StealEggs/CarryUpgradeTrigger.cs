@@ -1,0 +1,62 @@
+using UnityEngine;
+
+public class CarryUpgradeTrigger : MonoBehaviour
+{
+	[Header("Radius Detection")]
+	[SerializeField]
+	private float _detectionRadius;
+
+	[SerializeField]
+	private Transform _playerTransform;
+
+	[SerializeField]
+	private bool _autoFindPlayer;
+
+	[SerializeField]
+	private string _playerTag;
+
+	[Header("Gizmos")]
+	[SerializeField]
+	private Color _gizmoColor;
+
+	[SerializeField]
+	private bool _showGizmosAlways;
+
+	private bool _playerInside;
+
+	public bool IsPlayerInside => false;
+
+	public float DetectionRadius => 0f;
+
+	private void Start()
+	{
+	}
+
+	private void Update()
+	{
+	}
+
+	private void OnPlayerEnter()
+	{
+	}
+
+	private void OnPlayerExit()
+	{
+	}
+
+	public void SetPlayer(Transform player)
+	{
+	}
+
+	private void OnDrawGizmos()
+	{
+	}
+
+	private void OnDrawGizmosSelected()
+	{
+	}
+
+	private void DrawGizmos()
+	{
+	}
+}
